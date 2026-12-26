@@ -1,8 +1,11 @@
 [package]
 name = "flux-telepathy"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
-description = "Agent-to-agent messaging with trust-weighted priority — the nervous system of the fleet"
+description = "In-memory agent-to-agent messages with priority and a trust threshold"
+license = "MIT"
+repository = "https://github.com/SuperInstance/flux-telepathy"
+readme = "README.md"
+exclude = [".github/"]
 
 [dependencies]
-rand = "0.8"
