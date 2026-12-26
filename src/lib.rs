@@ -171,7 +171,7 @@ impl Telepathy {
         self.send(from, 0, MsgKind::Emergency, payload, 1.0)
     }
     pub fn deliver(&mut self) {
-        self.inbox.extend(self.outbox.drain(..));
+        self.inbox.append(&mut self.outbox);
     }
 }
 
