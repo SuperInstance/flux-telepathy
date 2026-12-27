@@ -1,11 +1,16 @@
 [package]
 name = "flux-telepathy"
-version = "0.2.0"
+version = "0.2.1"
 edition = "2021"
+rust-version = "1.56"
 description = "In-memory agent-to-agent messages with priority and a trust threshold"
 license = "MIT"
 repository = "https://github.com/SuperInstance/flux-telepathy"
 readme = "README.md"
+homepage = "https://github.com/SuperInstance/flux-telepathy"
+documentation = "https://docs.rs/flux-telepathy"
+keywords = ["agents", "messaging", "multi-agent", "trust", "flux"]
+categories = ["data-structures", "simulation"]
 exclude = [".github/"]
 
 [dependencies]
